@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">欧美审美木质摆件设计图：Nordic Balance Wooden Sculpture</title>
+  <desc id="desc">一款适合欧美家居审美的木质桌面摆件设计图，包含主视觉、正视图、侧视图、俯视图、材质、尺寸和工艺说明。</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f3eb"/>
+      <stop offset="1" stop-color="#e8dfd0"/>
+    </linearGradient>
+    <linearGradient id="walnut" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a321f"/>
+      <stop offset="0.42" stop-color="#8a5635"/>
+      <stop offset="1" stop-color="#3e2419"/>
+    </linearGradient>
+    <linearGradient id="oak" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c99459"/>
+      <stop offset="0.55" stop-color="#e0b77a"/>
+      <stop offset="1" stop-color="#a8753e"/>
+    </linearGradient>
+    <linearGradient id="shadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grainWalnut" width="170" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+      <rect width="170" height="36" fill="transparent"/>
+      <path d="M0 11 C32 2 54 26 91 13 S140 6 170 17" fill="none" stroke="#2d1810" stroke-opacity="0.28" stroke-width="2"/>
+      <path d="M0 25 C28 16 56 38 93 24 S139 17 170 29" fill="none" stroke="#c0824f" stroke-opacity="0.24" stroke-width="1.4"/>
+    </pattern>
+    <pattern id="grainOak" width="150" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(4)">
+      <rect width="150" height="28" fill="transparent"/>
+      <path d="M0 8 C24 3 51 15 80 9 S123 4 150 12" fill="none" stroke="#7d512a" stroke-opacity="0.20" stroke-width="1.5"/>
+      <path d="M0 20 C38 12 56 27 91 19 S128 14 150 22" fill="none" stroke="#f1d09a" stroke-opacity="0.24" stroke-width="1"/>
+    </pattern>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#1d140e" flood-opacity="0.25"/>
+    </filter>
+    <style>
+      .h1{font:700 46px/1.2 Inter,Arial,"Noto Sans SC",sans-serif;fill:#2d2a26;letter-spacing:.5px}
+      .h2{font:700 25px/1.3 Inter,Arial,"Noto Sans SC",sans-serif;fill:#3a332b}
+      .body{font:400 19px/1.5 Inter,Arial,"Noto Sans SC",sans-serif;fill:#51483f}
+      .small{font:400 15px/1.45 Inter,Arial,"Noto Sans SC",sans-serif;fill:#62584e}
+      .label{font:700 16px/1.2 Inter,Arial,"Noto Sans SC",sans-serif;fill:#322b24;letter-spacing:.6px}
+      .dim{font:600 14px/1.2 Inter,Arial,"Noto Sans SC",sans-serif;fill:#695b4e}
+      .line{stroke:#776858;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .thin{stroke:#a19180;stroke-width:1.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .card{fill:#fffaf2;stroke:#d6c8b7;stroke-width:1.5}
+    </style>
+  </defs>
+
+  <rect width="1600" height="1200" fill="url(#paper)"/>
+  <circle cx="1345" cy="140" r="190" fill="#d8c2a4" opacity="0.28"/>
+  <circle cx="210" cy="1040" r="240" fill="#b98d5b" opacity="0.13"/>
+
+  <text x="80" y="88" class="h1">Nordic Balance Wooden Sculpture</text>
+  <text x="82" y="128" class="body">欧美家居审美 · 极简弧线 · 胡桃木与白橡木双色 · 桌面/壁炉台/书架摆件</text>
+
+  <!-- main product render -->
+  <g transform="translate(120 200)" filter="url(#softShadow)">
+    <ellipse cx="470" cy="690" rx="390" ry="58" fill="#2c211b" opacity="0.16"/>
+    <rect x="110" y="625" width="720" height="70" rx="28" fill="url(#walnut)"/>
+    <rect x="110" y="625" width="720" height="70" rx="28" fill="url(#grainWalnut)" opacity="0.8"/>
+    <path d="M238 612 C284 368 421 197 573 195 C734 193 842 361 866 610 L785 610 C756 418 680 280 574 282 C468 284 363 428 326 612 Z" fill="url(#oak)"/>
+    <path d="M238 612 C284 368 421 197 573 195 C734 193 842 361 866 610 L785 610 C756 418 680 280 574 282 C468 284 363 428 326 612 Z" fill="url(#grainOak)" opacity="0.8"/>
+    <path d="M335 600 C372 430 470 320 577 319 C681 318 748 427 775 600 L694 600 C672 489 632 404 576 405 C518 406 449 495 420 600 Z" fill="#f7f3eb" opacity="0.96"/>
+    <circle cx="585" cy="510" r="96" fill="url(#walnut)"/>
+    <circle cx="585" cy="510" r="96" fill="url(#grainWalnut)" opacity="0.72"/>
+    <path d="M522 477 C557 432 620 431 655 476" class="thin" opacity="0.55"/>
+    <path d="M501 530 C550 567 625 564 670 520" class="thin" opacity="0.38"/>
+    <rect x="162" y="650" width="620" height="9" rx="4" fill="url(#shadow)" opacity="0.28"/>
+  </g>
+
+  <!-- concept card -->
+  <g transform="translate(1010 185)">
+    <rect class="card" x="0" y="0" width="500" height="320" rx="26"/>
+    <text x="34" y="52" class="h2">设计定位</text>
+    <text x="34" y="92" class="body">名称：Balance Arch / 平衡拱</text>
+    <text x="34" y="126" class="body">风格：Scandinavian + Mid-century Modern</text>
+    <text x="34" y="160" class="body">适用：客厅边柜、书房书架、壁炉台、玄关</text>
+    <text x="34" y="203" class="h2">视觉关键词</text>
+    <text x="34" y="242" class="body">温润、留白、自然木纹、雕塑感、低饱和色</text>
+    <text x="34" y="277" class="small">避免复杂雕花，以大曲面和柔和倒角匹配欧美极简家居。</text>
+  </g>
+
+  <!-- orthographic drawings -->
+  <g transform="translate(80 890)">
+    <rect class="card" x="0" y="0" width="450" height="230" rx="22"/>
+    <text x="25" y="42" class="label">正视图 / FRONT</text>
+    <rect x="74" y="165" width="300" height="32" rx="12" fill="url(#walnut)"/>
+    <path d="M120 160 C144 80 205 45 250 45 C318 45 363 96 382 160 L342 160 C320 105 290 78 250 78 C209 78 169 110 151 160 Z" fill="url(#oak)" stroke="#6d4b2f" stroke-width="2"/>
+    <circle cx="256" cy="124" r="31" fill="url(#walnut)" stroke="#3e2419" stroke-width="1.5"/>
+    <path d="M74 210 H374" class="line"/>
+    <path d="M74 202 V218 M374 202 V218" class="thin"/>
+    <text x="198" y="226" class="dim">320 mm</text>
+    <path d="M402 45 V197" class="line"/>
+    <path d="M394 45 H410 M394 197 H410" class="thin"/>
+    <text x="414" y="126" class="dim" transform="rotate(90 414 126)">220 mm</text>
+  </g>
+
+  <g transform="translate(575 890)">
+    <rect class="card" x="0" y="0" width="450" height="230" rx="22"/>
+    <text x="25" y="42" class="label">侧视图 / SIDE</text>
+    <rect x="95" y="166" width="260" height="32" rx="12" fill="url(#walnut)"/>
+    <path d="M140 162 C166 88 216 51 263 52 C312 54 340 95 351 162 L314 162 C299 114 283 86 257 84 C230 82 190 112 174 162 Z" fill="url(#oak)" stroke="#6d4b2f" stroke-width="2"/>
+    <ellipse cx="260" cy="124" rx="31" ry="28" fill="url(#walnut)" stroke="#3e2419" stroke-width="1.5"/>
+    <path d="M100 210 H350" class="line"/>
+    <path d="M100 202 V218 M350 202 V218" class="thin"/>
+    <text x="205" y="226" class="dim">120 mm 深</text>
+    <text x="107" y="77" class="small">拱体厚 38 mm，底座厚 30 mm，边缘 R8 倒角</text>
+  </g>
+
+  <g transform="translate(1070 890)">
+    <rect class="card" x="0" y="0" width="450" height="230" rx="22"/>
+    <text x="25" y="42" class="label">俯视图 / TOP</text>
+    <rect x="65" y="91" width="320" height="78" rx="24" fill="url(#walnut)" stroke="#4a2b1d" stroke-width="2"/>
+    <rect x="124" y="107" width="198" height="46" rx="22" fill="url(#oak)" stroke="#7c552f" stroke-width="1.5"/>
+    <circle cx="224" cy="130" r="22" fill="url(#walnut)" stroke="#3e2419" stroke-width="1.2"/>
+    <path d="M65 189 H385" class="line"/>
+    <path d="M65 181 V197 M385 181 V197" class="thin"/>
+    <text x="178" y="206" class="dim">320 mm</text>
+    <path d="M405 91 V169" class="line"/>
+    <path d="M397 91 H413 M397 169 H413" class="thin"/>
+    <text x="418" y="132" class="dim" transform="rotate(90 418 132)">120 mm</text>
+  </g>
+
+  <!-- specs strip -->
+  <g transform="translate(1010 540)">
+    <rect class="card" x="0" y="0" width="500" height="285" rx="26"/>
+    <text x="34" y="50" class="h2">材料与工艺建议</text>
+    <circle cx="48" cy="88" r="10" fill="#7a4a2e"/><text x="70" y="95" class="body">主体拱：白橡木 / 枫木，哑光清漆，保留浅色纹理</text>
+    <circle cx="48" cy="128" r="10" fill="#4b2b1d"/><text x="70" y="135" class="body">底座与球体：北美黑胡桃，木蜡油半哑光</text>
+    <circle cx="48" cy="168" r="10" fill="#b68c5e"/><text x="70" y="175" class="body">连接：隐藏木榫 + 环保木胶，球体可做磁吸定位</text>
+    <circle cx="48" cy="208" r="10" fill="#8f7f6f"/><text x="70" y="215" class="body">触感：全边 R6–R8 倒角，320–600 目细磨</text>
+    <text x="34" y="255" class="small">建议零售价位：中高端手作礼品；包装使用牛皮纸、棉布袋与极简说明卡。</text>
+  </g>
+</svg>
